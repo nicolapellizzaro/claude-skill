@@ -64,7 +64,7 @@ export default async function Page({ params }: Props) {
       <section className="block"><div className="head"><h2>Discussioni</h2></div>
         <div className="row" style={{ marginBottom: 16 }}><Link className="btn" href={episodeUrl(a, 0)}><MessageSquare size={18} aria-hidden />Parlane senza spoiler ({talk.get(0) ?? 0})</Link></div>
         {a.aired === 0 ? <p>Le discussioni per episodio si apriranno dopo l'uscita.</p> : <>
-          <div className="eps">{list.map((n) => { const seen = n <= progress; const c = talk.get(n) ?? 0; return <Link key={n} className={seen ? 'seen' : ''} href={episodeUrl(a, n)} aria-label={`Ep. ${n}, ${seen ? 'visto' : 'non visto'}, ${count(c, 'commento', 'commenti')}`}>Ep. {n}<small>{seen ? <MessageSquare size={13} aria-hidden /> : <Lock size={13} aria-hidden />}{c}</small></Link>; })}</div>
+          <div className="eps">{list.map((n) => { const seen = n <= progress; const c = talk.get(n) ?? 0; return <Link key={n} className={seen ? 'seen' : ''} href={episodeUrl(a, n)}>Ep. {n} <small>{seen ? <MessageSquare size={13} aria-hidden /> : <Lock size={13} aria-hidden />}{c}<span className="sr"> {c === 1 ? 'commento' : 'commenti'}, {seen ? 'visto' : 'non visto'}</span></small></Link>; })}</div>
           {a.aired > SHOWN && <form action={`/anime/${a.slug}/episodio`} className="row" style={{ marginTop: 16 }}><label htmlFor="vai">Vai all'episodio</label><input id="vai" name="n" type="number" min={1} max={a.aired} required style={{ width: 110 }} /><button className="btn">Apri</button></form>}</>}
       </section>
 
