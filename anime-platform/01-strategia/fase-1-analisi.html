@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Anime Platform, Fase 1</title>
+<meta name="claude:search" content="Documento di analisi della Fase 1 per Anime Platform, una piattaforma per scoprire, seguire e discutere anime. Contiene fattibilità delle fonti dati e licenze, concorrenti, pubblico, posizionamento, direzione visiva con anteprima della Home e le decisioni da approvare. Aspetto scuro, blu notte e viola, con illustrazioni al crepuscolo.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+1:wght@400;500;700&family=Shippori+Mincho+B1:wght@600;800&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#0c0b16;--blu:#141a3a;--card:#191730;--line:#3a3560;--ink:#f3f0fb;--mut:#b3adcc;--vio:#a08cff;--deep:#5a3fd6;--luce:#ffb58c}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "M PLUS 1",system-ui,sans-serif;overflow-x:clip}
+h1,h2,.t{font-family:"Shippori Mincho B1",Georgia,serif;font-weight:800;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,4.6vw,52px)}h2{font-size:clamp(26px,3.2vw,38px);margin-bottom:14px}
+h3{font-size:18px;line-height:1.35;margin:0 0 6px}p{margin:0 0 12px;max-width:68ch}a{color:var(--vio)}
+:focus-visible{outline:3px solid var(--luce);outline-offset:3px}
+.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}.in{max-width:1240px;margin:auto}
+.blu{background:var(--blu)}.lead{font-size:18px}.mut{color:var(--mut)}.sm{font-size:14px;color:var(--mut)}
+nav.s{position:static;background:var(--bg);border-bottom:1px solid var(--line);padding:0 max(5vw,16px)}
+nav.s div{display:flex;gap:26px;max-width:1240px;margin:auto}nav.s a{flex:none;padding:14px 0;color:var(--ink);text-decoration:none;font-size:15px}nav.s a:hover{color:var(--luce)}
+.scroll{overflow-x:auto}
+@media(min-width:900px){nav.s{position:sticky;top:0;z-index:5}}
+.top{display:grid;grid-template-columns:1.25fr 1fr;gap:20px 56px;align-items:end;margin-bottom:34px}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:28px 56px}.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 40px}
+@media(max-width:820px){.top,.g2,.g3{grid-template-columns:minmax(0,1fr)}}
+/* anteprima home */
+.app{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--bg)}
+.bar{display:flex;gap:22px;align-items:center;padding:12px 20px;font-size:14px}.bar b{font:800 19px "Shippori Mincho B1",serif}
+.bar span{color:var(--mut)}.bar span.on{color:var(--ink);box-shadow:0 2px 0 var(--luce)}.bar i{margin-left:auto;font-style:normal;color:var(--mut);background:var(--card);border-radius:8px;padding:7px 14px;width:230px}
+.feat{position:relative;height:clamp(330px,34vw,430px);overflow:hidden}.feat>svg{position:absolute;inset:0;width:100%;height:100%}
+.feat>div{position:absolute;left:0;bottom:0;padding:26px;max-width:470px}.feat .t{font-size:clamp(26px,3.4vw,42px);margin-bottom:8px}
+.feat p{font-size:15px;margin:0 0 14px}.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:8px;background:var(--luce);color:#1c1020;font-weight:700;font-size:15px}
+.rail{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;padding:20px}.rail svg{width:100%;height:auto;display:block;border-radius:8px}.rail b{display:block;font-size:14px;line-height:1.3;margin-top:8px}.rail small{font-size:13px;line-height:1.35;color:var(--mut);display:block;margin-top:3px}
+.shield{margin:0 20px 20px;background:var(--card);border-radius:8px;padding:12px 16px;font-size:14px}
+.tabs{display:none}
+@media(max-width:700px){.bar span,.bar i{display:none}.rail{display:flex;overflow-x:auto}.rail>div{flex:0 0 132px}.feat{height:390px}.feat>div{padding:18px}
+.tabs{display:grid;grid-template-columns:repeat(5,1fr);text-align:center;font-size:13px;padding:14px 4px;border-top:1px solid var(--line);color:var(--mut)}.tabs b{color:var(--luce);font-weight:500}}
+/* decisioni */
+ol.d{list-style:none;margin:26px 0 0;padding:0}ol.d li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:6px 48px;padding:20px 0;border-top:1px solid var(--line)}ol.d h3{font-size:20px}ol.d p{margin:0}ol.d strong{color:var(--luce)}
+@media(max-width:700px){ol.d li{grid-template-columns:minmax(0,1fr)}}
+table{width:100%;border-collapse:collapse;font-size:15px;margin-top:16px}th{text-align:left;font-weight:500;color:var(--mut);font-size:14px}th,td{padding:13px 18px 13px 0;vertical-align:top;border-bottom:1px solid var(--line)}
+td:first-child{font-weight:700}.no{color:#ff9aa8}.si{color:var(--luce)}.fo{color:var(--vio)}
+@media(max-width:700px){.stack thead{display:none}.stack tr{display:grid;padding-block:12px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0 3px 7.5em}.stack td::before{content:attr(data-l);float:left;width:7em;margin-left:-7.5em;color:var(--mut)}.stack td:first-child{padding-left:0;font-size:17px}.stack td:first-child::before{display:none}}
+.big{font:800 clamp(38px,5vw,60px)/1 "Shippori Mincho B1",serif;color:var(--luce);display:block;margin-bottom:8px}
+.sw{display:grid;grid-template-columns:repeat(6,1fr);margin:18px 0 8px}.sw div{padding:64px 12px 12px;font-size:13px;line-height:1.4}
+@media(max-width:700px){.sw{grid-template-columns:repeat(3,1fr)}}
+ul{padding-left:20px;margin:0}li{margin-bottom:7px}ol.d li{margin:0}
+.src{columns:2;column-gap:56px;font-size:14px}@media(max-width:700px){.src{columns:1}}
+</style></head><body>
+<header class="band" style="padding-bottom:36px"><div class="in">
+<div class="top"><h1>Il progetto è fattibile, ma non sui dati di AniList</h1>
+<div><p class="lead" style="margin:0">Il mercato c'è. Lo spazio più promettente non è un altro catalogo: è un diario anime in italiano, che spiega i consigli e protegge dagli spoiler. Prima della Fase 2 servono quattro tue decisioni.</p></div></div>
+<div class="app" role="img" aria-label="Anteprima della direzione visiva: Home con serie in corso, consigli motivati e protezione spoiler">
+<div class="bar"><b>Anime Platform</b><span class="on">Home</span><span>Esplora</span><span>Libreria</span><span>Community</span><span>Profilo</span><i>Cerca anime o personaggi</i></div>
+<div class="feat"><svg id="hero" viewBox="0 0 1200 430" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg><div><div class="t">Linea 9 per il mare</div><p>Sei all'episodio 6 di 12. Il prossimo dura 24 minuti.</p><span class="btn">Segna episodio 7</span></div></div>
+<div class="rail" id="rail"></div>
+<div class="shield">3 discussioni parlano di episodi che non hai ancora visto. Le mostriamo quando arrivi all'episodio 7.</div>
+<div class="tabs"><b>Home</b><span>Esplora</span><span>Libreria</span><span>Social</span><span>Profilo</span></div>
+</div><p class="sm" style="margin:12px 0 0;max-width:none">Anteprima della direzione visiva, non ancora una schermata definitiva. Titoli, dati e illustrazioni sono inventati.</p>
+</div></header>
+<nav class="s scroll" aria-label="Sezioni"><div><a href="#decisioni">Decisioni</a><a href="#dati">Dati e licenze</a><a href="#concorrenti">Concorrenti</a><a href="#pubblico">Pubblico</a><a href="#design">Direzione visiva</a><a href="#rischi">Rischi e verifiche</a><a href="#fonti">Fonti</a></div></nav>
+
+<section class="band blu" id="decisioni"><div class="in"><h2>Quattro decisioni da approvare</h2><p>Per ognuna c'è una proposta. Se vanno bene tutte, basta un sì.</p>
+<ol class="d">
+<li><h3>A chi parliamo per primi</h3><p><strong>Italia, in italiano.</strong> All'estero ci si scontra subito con servizi da milioni di utenti. Il limite è un pubblico più piccolo: l'interfaccia nasce quindi traducibile, e l'inglese arriva dopo.</p></li>
+<li><h3>Da dove arrivano i dati</h3><p><strong>TMDB con licenza commerciale, più Wikidata.</strong> TMDB copre schede, immagini e dove guardare. Wikidata collega le opere tra loro ed è riutilizzabile liberamente. Da confermare con un test di copertura prima di costruire.</p></li>
+<li><h3>Sito web o app</h3><p><strong>Prima il web responsive.</strong> Il testo del brief chiede desktop, tablet e smartphone, mentre la roadmap grafica parla di un'app iOS e Android. Il web si pubblica senza passare dagli store ed è trovabile su Google. L'app arriva quando gli utenti tornano ogni settimana.</p></li>
+<li><h3>Che cosa ci rende diversi</h3><p><strong>Consigli motivati e zero spoiler.</strong> Ogni consiglio dice perché ti viene proposto. Ogni discussione è legata a un episodio e resta coperta finché non lo hai visto.</p></li>
+</ol></div></section>
+
+<section class="band" id="dati"><div class="in"><h2>Le licenze decidono la fonte, non la qualità dei dati</h2>
+<p>I termini di AniList vietano l'uso dell'API in servizi concorrenti della stessa natura, e citano proprio liste e tracker di anime. Un'eccezione si può chiedere, ma solo con una sincronizzazione continua con gli account AniList.</p>
+<table class="stack"><thead><tr><th>Fonte</th><th>Uso commerciale</th><th>Limite principale</th><th>Ruolo proposto</th></tr></thead><tbody>
+<tr><td>TMDB</td><td>Sì, a pagamento: 149 $ al mese sotto 1 milione di ricavi, secondo il forum ufficiale</td><td>Serve un permesso per addestrare modelli di AI. Vanno citati TMDB e JustWatch</td><td class="si">Fonte principale</td></tr>
+<tr><td>Wikidata</td><td>Sì, pubblico dominio (CC0)</td><td>Copertura disomogenea, poche immagini utili</td><td class="si">Collegamenti e identificativi</td></tr>
+<tr><td>AniList</td><td>Gratis sotto 150 $ al mese di ricavi, poi licenza</td><td>Vietati tracker concorrenti e raccolta massiva. Limite attuale: 30 richieste al minuto</td><td class="no">Solo su accordo scritto</td></tr>
+<tr><td>MyAnimeList</td><td>Le app che generano ricavi sono una categoria a parte; risulta necessario un consenso scritto</td><td>Clausole esatte da leggere sul testo integrale</td><td class="no">Solo su accordo scritto</td></tr>
+<tr><td>Anime News Network</td><td>Gratis, con citazione e link</td><td>Circa 1 richiesta al secondo; uso commerciale non esplicitato</td><td class="fo">Riserva, da chiarire</td></tr>
+<tr><td>anime-offline-database</td><td>Licenza ODbL, con obbligo di condivisione</td><td>Archiviato a luglio 2026; aggrega fonti con termini propri</td><td class="no">Da evitare come base</td></tr>
+</tbody></table>
+<div class="g2" style="margin-top:30px"><div><h3>Conseguenze sul prodotto</h3><ul><li>Il catalogo non potrà dirsi "completo" al lancio: diremo quante opere copre.</li><li>Voti, recensioni, liste e discussioni saranno solo nostri, mai importati da altri.</li><li>La ricerca per personaggio è la funzione più a rischio: le fonti utilizzabili la coprono solo in parte.</li><li>L'algoritmo parte da regole e somiglianze tra opere, non da un modello addestrato sui dati di TMDB.</li></ul></div>
+<div><h3>Quanto pesa sui conti</h3><p>Con un abbonamento ipotetico da 3 $ al mese, i 149 $ della licenza richiedono 50 abbonati, prima di tasse e commissioni. È un costo sostenibile, che scatta dal primo ricavo, pubblicità compresa.</p></div></div>
+</div></section>
+
+<section class="band blu" id="concorrenti"><div class="in"><h2>Catalogo e liste esistono già. Puntiamo su italiano e niente spoiler</h2>
+<table class="stack"><thead><tr><th>Servizio</th><th>Punto di forza</th><th>Punto debole o incognita</th><th>Cosa ne ricaviamo</th></tr></thead><tbody>
+<tr><td>MyAnimeList</td><td>Dimensione: 19,5 milioni di iscritti dichiarati (2025)</td><td>Pensato per un pubblico internazionale</td><td>Non competere sulla quantità</td></tr>
+<tr><td>AniList</td><td>Moderno, personalizzabile, statistiche ricche</td><td>Schermate dense, che possono disorientare chi inizia</td><td>Essere più semplici al primo uso</td></tr>
+<tr><td>Anime.com</td><td>App uscita nel 2026: avvisi sugli episodi, import delle liste, tier list, community</td><td>Molto recente, tenuta da osservare</td><td>È il rivale più vicino: l'import delle liste è ormai atteso</td></tr>
+<tr><td>AnimeClick</td><td>Riferimento italiano, attivo dal 1998, gestito da un'associazione non profit</td><td>Da provare a fondo: tracking e consigli</td><td>Possibile partner, prima che rivale</td></tr>
+<tr><td>Simkl</td><td>Anime, serie e film insieme; piani a pagamento già attivi</td><td>Non dedicato solo agli anime</td><td>Qualcuno paga per il tracking</td></tr>
+<tr><td>Kitsu, Anime-Planet</td><td>Il primo sul social, il secondo su scoperta e streaming legale</td><td>Attività della community messa in dubbio da alcuni utenti</td><td>Una community vuota allontana le persone</td></tr>
+</tbody></table><p class="sm" style="margin-top:14px">I giudizi qualitativi vengono da recensioni e forum, in parte datati. Vanno confermati provando ogni servizio prima di chiudere la Fase 2.</p></div></section>
+
+<section class="band" id="pubblico"><div class="in"><h2>Un pubblico giovane, abituato a guardare ogni settimana</h2>
+<div class="g3" style="margin:26px 0 38px"><div><span class="big">50%</span>della Gen Z guarda anime ogni settimana. Tra i Millennial è il 48%. Studio Dentsu 2025, 10 Paesi, Italia compresa.</div>
+<div><span class="big">57,1%</span>dei ricavi 2025 dell'industria anime arriva da fuori Giappone, su 4.450 miliardi di yen. Dati preliminari AJA.</div>
+<div><span class="big">21 mln</span>di abbonati paganti a Crunchyroll a maggio 2026. Erano 17 milioni un anno prima.</div></div>
+<h3 style="font-size:20px;margin-bottom:14px">Tre profili, in ordine di priorità</h3>
+<div class="g3"><div><h3 class="si">Chi segue le stagioni</h3><p>Guarda 3 o più serie in corso su piattaforme diverse. Perde il segno e teme gli spoiler. È il profilo su cui costruire l'MVP: torna ogni settimana.</p></div>
+<div><h3>Chi non sa cosa guardare</h3><p>Ha visto i titoli famosi e vuole il prossimo. Gli elenchi infiniti lo bloccano. Gli servono pochi consigli, con un motivo.</p></div>
+<div><h3>Chi vuole parlarne</h3><p>Scrive recensioni e cerca confronto. È un gruppo piccolo, ma produce i contenuti che attirano gli altri. Va invitato per primo.</p></div></div>
+<p class="sm">I profili sono ipotesi nostre, da verificare con le interviste. Non ho trovato una percentuale affidabile riferita alla sola Italia.</p></div></section>
+
+<section class="band blu" id="design"><div class="in"><h2>Direzione visiva: l'ora blu</h2>
+<div class="g2"><p>Molte scene anime memorabili stanno al crepuscolo, tra pali della luce, colline e finestre accese. Il nero e il blu notte fanno da cielo, il viola segna ciò che si può toccare, una luce calda indica l'unica azione importante della schermata.</p>
+<p>I poster portano il colore, l'interfaccia resta ferma. Niente neon, niente mascotte. Le illustrazioni di Rufy e Goku presenti nella roadmap non possono comparire nel prodotto: sono personaggi protetti.</p></div>
+<div class="sw"><div style="background:#0c0b16;color:#f3f0fb">Notte<br>#0C0B16</div><div style="background:#141a3a;color:#f3f0fb;outline:1px solid #3a3560">Blu notte<br>#141A3A</div><div style="background:#5a3fd6;color:#fff">Viola pieno<br>#5A3FD6</div><div style="background:#a08cff;color:#0c0b16">Viola chiaro<br>#A08CFF</div><div style="background:#ffb58c;color:#1c1020">Luce<br>#FFB58C</div><div style="background:#f3f0fb;color:#0c0b16">Testo<br>#F3F0FB</div></div>
+<p class="sm" id="contr"></p>
+<div class="g2" style="margin-top:28px"><div><div class="t" style="font-size:40px">Episodio 7 <span style="font-weight:600">第七話</span></div><p style="margin-top:10px"><b>Shippori Mincho</b> per i titoli: ricorda i cartelli degli episodi nelle serie giapponesi.</p><p><b>M PLUS 1</b> per tutta l'interfaccia. Entrambi includono i caratteri giapponesi, utili per i titoli originali.</p></div>
+<div><h3>Navigazione: cinque voci su telefono, non sei</h3><p>Esplora e Ricerca rispondono alla stessa domanda. Le unirei in una sola voce su telefono; su desktop la ricerca resta sempre visibile in alto. Tutte le funzioni del brief restano.</p><h3>Movimento</h3><p>Transizioni brevi, da 150 a 300 ms, usate per confermare un'azione. Si disattivano se il dispositivo chiede meno animazioni.</p></div></div></div></section>
+
+<section class="band" id="rischi"><div class="in"><h2>Prima di progettare, quattro verifiche</h2>
+<table class="stack"><thead><tr><th>Verifica</th><th>Come</th><th>Si va avanti se</th><th>Chi</th></tr></thead><tbody>
+<tr><td>Copertura dei dati</td><td>200 titoli tra famosi, stagionali e di nicchia, cercati su TMDB e Wikidata</td><td>Almeno 90% trovati e 70% con trama in italiano</td><td>Io, con una chiave TMDB gratuita</td></tr>
+<tr><td>Licenze</td><td>Email a TMDB, e ad AniList per l'import delle liste</td><td>TMDB conferma per iscritto prezzo e uso nei consigli</td><td>Tu invii, io preparo i testi</td></tr>
+<tr><td>Bisogno reale</td><td>8 interviste a chi segue serie in corso</td><td>Almeno 5 citano da soli spoiler, episodi persi o scelta difficile</td><td>Tu conduci, io preparo le domande</td></tr>
+<tr><td>Interesse</td><td>Pagina di presentazione con lista d'attesa</td><td>Almeno 100 iscritti in 4 settimane</td><td>Io la realizzo, tu la diffondi</td></tr>
+</tbody></table><p class="sm" style="margin-top:12px">Le soglie sono proposte ragionate, non standard di settore.</p>
+<div class="g2" style="margin-top:32px"><div><h3>Rischi principali</h3><ul><li><b>Community vuota.</b> Al lancio il servizio deve essere utile anche da soli: tracking e consigli prima, discussioni solo sulle serie di stagione.</li><li><b>Fonte unica.</b> Ogni opera avrà un nostro identificativo, così si può cambiare fornitore.</li><li><b>Immagini.</b> La licenza di un'API non trasferisce i diritti sui poster: è un punto da chiarire con un legale.</li><li><b>Consigli deboli.</b> Con pochi utenti le somiglianze di gusto non funzionano: si parte da generi, voti e opere simili.</li></ul></div>
+<div><h3>Obblighi e scelte da rimandare</h3><ul><li>Dati personali (GDPR), utenti minorenni e gestione delle segnalazioni (DSA) richiedono un parere legale prima della beta pubblica.</li><li>Shop, eventi e feed in stile Threads restano fuori dall'MVP.</li><li>"Anime Platform" è un nome di lavoro: quello definitivo va scelto con una verifica dei marchi.</li></ul></div></div></div></section>
+
+<footer class="band blu" id="fonti"><div class="in"><h2>Fonti e limiti della ricerca</h2><p>Ricerca del 25 dicembre 2026. Ho consultato quasi tutte le fonti attraverso estratti dei motori di ricerca, perché i siti non erano raggiungibili direttamente. I termini di licenza vanno riletti sul testo integrale prima di firmare o costruire.</p><div class="src" id="src"></div></div></footer>
+<script>{
+const $=i=>document.getElementById(i);
+const pole=(x,h,s,c)=>`<g stroke="${c}" fill="none" stroke-width="${7*s}"><path d="M${x} 440V${h}"/><path stroke-width="${5*s}" d="M${x-38*s} ${h+22*s}h${76*s}M${x-28*s} ${h+44*s}h${56*s}"/></g><rect x="${x+5*s}" y="${h+56*s}" width="${20*s}" height="${32*s}" rx="${4*s}" fill="${c}"/>`;
+const wire=(a,b,c,d,k)=>`<path d="M${a} ${b}Q${(a+c)/2} ${Math.max(b,d)+38} ${c} ${d}" fill="none" stroke="${k}" stroke-width="2"/>`;
+const house=(x,y,w,h,on)=>`<path d="M${x-7} ${y}L${x+w/2} ${y-w*.34}L${x+w+7} ${y}z" fill="#0f0d22"/><rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#17143a"/>${on?`<rect x="${x+w*.18}" y="${y+11}" width="${w*.24}" height="13" fill="#ffcf9e"/><rect x="${x+w*.56}" y="${y+11}" width="${w*.24}" height="13" fill="#ffb58c"/>`:''}`;
+let town='';for(let i=0;i<15;i++)town+=house(600+i*43,322+((i*37)%5)*9-i*2.2,34+(i*13)%14,130,i%3!=1);
+$('hero').innerHTML=`<defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#141a4a"/><stop offset=".5" stop-color="#5a3fa8"/><stop offset=".82" stop-color="#f0917f"/></linearGradient><linearGradient id="sh" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0c0b16" stop-opacity=".92"/><stop offset=".6" stop-color="#0c0b16" stop-opacity="0"/></linearGradient></defs>
+<rect width="1200" height="430" fill="url(#sk)"/>${[[120,50],[300,30],[480,90],[620,40],[1010,36],[1120,80],[700,110]].map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="2" fill="#fff"/>`).join('')}
+<circle cx="830" cy="196" r="74" fill="#ffe0bd"/>
+<path d="M520 172c40-34 88-30 108-8 34-30 92-22 104 10 40-10 74 6 84 24H470c8-18 26-28 50-26z" fill="#b476c4"/><path d="M930 128c28-24 64-20 78-4 28-20 70-12 80 12 28-4 48 8 54 20H896c4-16 16-28 34-28z" fill="#8a63c9"/>
+<path d="M0 300Q220 210 460 272T900 246T1200 262V430H0z" fill="#4a3796"/><path d="M0 340Q300 270 620 318T1200 288V430H0z" fill="#2c2468"/>
+${town}<path d="M0 372Q400 338 760 394T1200 386V430H0z" fill="#0f0d22"/>
+${wire(560,84,1010,46,'#0f0d22')}${wire(560,106,1010,74,'#0f0d22')}${wire(1010,46,1290,20,'#0f0d22')}${wire(1010,74,1290,48,'#0f0d22')}${wire(250,150,560,84,'#0f0d22')}${pole(560,62,.9,'#0f0d22')}${pole(1010,18,1.3,'#0f0d22')}
+<rect width="1200" height="430" fill="url(#sh)"/>`;
+const P=[
+['Il custode delle maree','Perché ti è piaciuto il ritmo lento di Linea 9','#0f2a4d','#2f7f9d',`<circle cx="104" cy="66" r="24" fill="#f6ead0"/><path d="M0 130q40-18 80 0t80 0V240H0z" fill="#17516f"/><path d="M0 164q40-18 80 0t80 0V240H0z" fill="#0e3550"/><path d="M52 180V96l10-14 10 14v84z" fill="#f3f0fb"/><path d="M62 82l10 14v84H62z" fill="#b9c3da"/><rect x="55" y="86" width="14" height="10" fill="#ffb58c"/><path d="M34 180q28-14 58 0l14 60H20z" fill="#081c2c"/>`],
+['Lanterne di novembre','Perché hai dato 9 a due storie corali','#2a1238','#8c2f5b',`${[[36,60,1],[84,40,1.3],[128,78,.9],[62,112,.8]].map(([x,y,s])=>`<path d="M${x} 0V${y}" stroke="#12081c"/><ellipse cx="${x}" cy="${y+18*s}" rx="${15*s}" ry="${19*s}" fill="#ff9a6b"/><ellipse cx="${x-4*s}" cy="${y+18*s}" rx="${6*s}" ry="${17*s}" fill="#ffd0a0"/>`).join('')}<path d="M0 190q80-46 160 0v50H0z" fill="#12081c"/><path d="M50 196v-34h60v34M42 162h76l-8-12H50z" fill="#12081c" stroke="#12081c" stroke-width="6"/>`],
+['Officina Orione','Perché cerchi serie da 12 episodi','#10142e','#3a4ea0',`<circle cx="80" cy="96" r="54" fill="#c9cfe8"/><path d="M80 42a54 54 0 0 1 0 108 70 70 0 0 0 0-108z" fill="#8f98c4"/><circle cx="60" cy="84" r="9" fill="#a7afd4"/><circle cx="76" cy="118" r="6" fill="#a7afd4"/><path d="M0 206h160v34H0z" fill="#090b1c"/><path d="M96 206V120l22-22 8 8-18 20v80z" fill="#090b1c"/><circle cx="122" cy="102" r="8" fill="#ffb58c"/>`],
+['Settimo binario','Perché piace a chi ha gusti vicini ai tuoi','#3b2a7a','#e58a7a',`<circle cx="80" cy="104" r="32" fill="#ffe0bd"/><path d="M0 140h160v100H0z" fill="#1c1640"/><path d="M72 140h16l52 100H20z" fill="#2f2664"/><path d="M76 140L40 240M84 140l36 100" stroke="#ffb58c" stroke-width="3"/><path d="M66 162h28M58 184h44M48 210h64" stroke="#0f0d22" stroke-width="5"/><path d="M126 200V70M112 82h28" stroke="#0f0d22" stroke-width="5"/>`],
+['La serra sul tetto','Novità di stagione, stesso studio di Linea 9','#14324a','#5f8f86',`<path d="M24 130L80 84l56 46v66H24z" fill="#cfe8dc"/><path d="M80 84l56 46v66H80z" fill="#93bfb0"/><path d="M24 130h112M52 107v89M80 84v112M108 107v89" stroke="#14324a" stroke-width="3" fill="none"/><path d="M40 196c0-30 14-34 16-46 6 14 16 20 12 46M92 196c-2-26 10-30 14-44 6 16 16 22 14 44" fill="#1f6a55"/><path d="M0 196h160v44H0z" fill="#0a1c2b"/>`]];
+$('rail').innerHTML=P.map((p,i)=>`<div><svg viewBox="0 0 160 240" aria-hidden="true"><defs><linearGradient id="p${i}" x1="0" y1="0" x2="0" y2="1"><stop stop-color="${p[2]}"/><stop offset=".8" stop-color="${p[3]}"/></linearGradient></defs><rect width="160" height="240" fill="url(#p${i})"/>${p[4]}</svg><b>${p[0]}</b><small>${p[1]}</small></div>`).join('');
+const L=h=>{const c=[1,3,5].map(i=>parseInt(h.substr(i,2),16)/255).map(v=>v<=.03928?v/12.92:((v+.055)/1.055)**2.4);return .2126*c[0]+.7152*c[1]+.0722*c[2]},R=(a,b)=>{const[x,y]=[L(a),L(b)].sort((m,n)=>n-m);return((x+.05)/(y+.05)).toFixed(1).replace('.',',')};
+$('contr').textContent=`Contrasto su Notte: testo ${R('#f3f0fb','#0c0b16')}, testo secondario ${R('#b3adcc','#0c0b16')}, viola chiaro ${R('#a08cff','#0c0b16')}, luce ${R('#ffb58c','#0c0b16')}. La soglia minima di accessibilità è 4,5.`;
+$('src').innerHTML=[
+['Termini API AniList','https://anilist.gitbook.io/anilist-apiv2-docs/docs/guide/terms-of-use'],['Limiti di richieste AniList','https://docs.anilist.co/guide/rate-limiting'],['Accordo API MyAnimeList','https://myanimelist.net/static/apiagreement.html'],['Consenso scritto MAL, fonte secondaria','https://github.com/KOU050223/animeishi/issues/881'],['Termini API TMDB','https://www.themoviedb.org/api-terms-of-use'],['Prezzo commerciale TMDB, forum','https://www.themoviedb.org/talk/69cbf4f91b914f0e9542a772'],['Disponibilità streaming TMDB e JustWatch','https://developer.themoviedb.org/reference/tv-series-watch-providers'],['Licenza Wikidata','https://www.wikidata.org/wiki/Wikidata:Licensing'],['API Anime News Network','https://www.animenewsnetwork.com/encyclopedia/api.php'],['anime-offline-database (letto direttamente)','https://github.com/manami-project/anime-offline-database'],['Mercato anime 2025, Señal News','https://senalnews.com/en/data/japans-anime-market-hits-record-282-billion-in-2025'],['Studio Dentsu 2025','https://www.dentsu.com/us/en/blog/three-reasons-marketers-should-notice-anime'],['Abbonati Crunchyroll','https://www.animenewsnetwork.com/press-release/2026-05-08/crunchyroll-reaches-21-million-subscribers/.237189'],['MyAnimeList, utenti e storia','https://en.wikipedia.org/wiki/MyAnimeList'],['Anime.com su App Store','https://apps.apple.com/us/app/anime-com/id6780653193'],['AnimeClick','https://en.wikipedia.org/wiki/AnimeClick.it'],['Piani Simkl','https://simkl.com/vip/'],['Confronto tra alternative','https://alternativeto.net/software/anilist-co']
+].map(s=>`<p><a href="${s[1]}">${s[0]}</a></p>`).join('');
+for(const t of document.querySelectorAll('.stack'))for(const r of t.tBodies[0].rows)[...r.cells].forEach((c,i)=>c.dataset.l=t.tHead.rows[0].cells[i].textContent);
+}</script></body></html>
